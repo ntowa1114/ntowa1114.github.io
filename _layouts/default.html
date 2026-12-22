@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ site.title }}</title>
-<meta name="description" content="{{ site.description }}">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
 <style>
   body {
     margin: 0;
@@ -71,18 +71,18 @@
 <div class="wrap">
 
 <header>
-  <h1>{{ site.title }}</h1>
+  <h1><a href="/" style="color:inherit;text-decoration:none">{{ site.title }}</a></h1>
 </header>
 
 <nav>
-  <a href="#about">About</a>
-  <a href="#expertise">Expertise</a>
-  <a href="#skills">Skills</a>
-  <a href="#career">Experience</a>
-  <a href="#awards">Awards</a>
-  <a href="#qualifications">Qualifications</a>
-  <a href="#works">Works</a>
-  <a href="#contact">Contact</a>
+  <a href="/#about">About</a>
+  <a href="/#expertise">Expertise</a>
+  <a href="/#skills">Skills</a>
+  <a href="/#career">Experience</a>
+  <a href="/#awards">Awards</a>
+  <a href="/#qualifications">Qualifications</a>
+  <a href="/#works">Works</a>
+  <a href="/#contact">Contact</a>
 </nav>
 
 {{ content }}
