@@ -5,9 +5,10 @@ layout: default
   <h2>About</h2>
   <ul>
     <li>早稲田大学 基幹理工学部 情報理工学科</li>
-    <li>大学では暗号プロトコル、ブロックチェーン、ゼロ知識証明、セキュリティを広く研究する佐古和恵研究室に所属</li>
-    <li>卒業論文の研究は EC サイトのクレジットカード情報などを狙った Web スキミング</li>
-    <li>株式会社DONUTSでジョブカン勤怠管理の開発保守を担当（主に PHP を使用）</li>
+    <li>暗号プロトコル、ブロックチェーン、ゼロ知識証明、セキュリティを広く研究する佐古和恵研究室に所属</li>
+    <li>ECサイトのクレジットカード情報などを狙ったWebスキミングの消費者側の対策を研究し卒業論文を執筆</li>
+    <li>株式会社DONUTSでジョブカン勤怠管理の開発保守を担当（PHP）</li>
+    <li>Webアプリケーションを中心に個人開発をおこなう</li>
   </ul>
 
   <h3>Links</h3>
@@ -21,8 +22,8 @@ layout: default
 <section id="expertise">
   <h2>Expertise</h2>
   <ul>
-    <li>Web アプリ</li>
-    <li>iOS アプリ開発</li>
+    <li>Webアプリ開発</li>
+    <li>iOSアプリ開発</li>
     <li>GitHub リポジトリを用いたチーム開発（Issue / Pull Request / merge 等）</li>
     <li>保守</li>
     <li>設計</li>
@@ -33,7 +34,38 @@ layout: default
 
 <section id="skills">
   <h2>Skills</h2>
-  <p>Python / Java / PHP / HTML / CSS / AWS / Docker / GitHub / Git / Tailwind / TypeScript / JavaScript / アセンブリ / Markdown</p>
+
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <p>TypeScript / JavaScript / Python / Java / PHP / Swift / アセンブリ</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Frontend</h3>
+      <p>React / Tailwind CSS / HTML / CSS</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Database</h3>
+      <p>PostgreSQL / MySQL / Neon / Supabase</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Cloud / Hosting</h3>
+      <p>Google Cloud / Vercel</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>AWS</h3>
+      <p>EC2 / Lambda / S3 / DynamoDB / CloudFront / Route 53 / Cognito / KMS / EventBridge Scheduler / Amplify</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Tools</h3>
+      <p>Git / GitHub / Docker / Markdown / Claude / Figma</p>
+    </div>
+  </div>
 </section>
 
 <section id="career">
@@ -70,21 +102,45 @@ layout: default
     </tr>
   </table>
 </section>
-
+<section id="research">
+  <h2>Research</h2>
+  <dt>卒業論文/</dt>
+  <p>EC サイトのクレジットカード情報などを狙った Web スキミングを題材とした卒業論文</p>
+  <p>--準備中--</p>
+  
+  <a href="https://github.com/ntowa1114/grad_res" target="_blank" rel="noopener">GitHub</a></dd>
+</section>
 <section id="works">
   <h2>Works</h2>
   <dl>
-    <dt>TABTube（2026年）</dt>
+    <dt>TABTube</dt>
     <dd>YouTube のギター・ベースの TAB 譜動画で、区間ループと段階的テンポアップを使って練習できる Web アプリ。軽音サークルでの練習と、TAB 譜動画の投稿者としての経験から作り始めた。後輩に使ってもらった v1 の反省をもとに、AWS のサーバーレス構成（TypeScript・CDK）で設計から作り直した。「止まらない・月数ドル以内・一人で保守できる」を基準に技術を選び、判断は ADR に残した。実装は AI と協働し、検証の仕組み（テスト・CI・承認付きのデプロイ）を自分で整えてレビューした。<br>
     <a href="/works/tabtube/">開発の記録</a> / <a href="https://tab-tube.com" target="_blank" rel="noopener">サービス</a> / <a href="https://github.com/ntowa1114/TABTube" target="_blank" rel="noopener">GitHub</a></dd>
 
     <dt>卒業研究</dt>
     <dd>EC サイトのクレジットカード情報などを狙った Web スキミングを題材とした卒業論文。佐古和恵研究室（暗号プロトコル・ブロックチェーン・ゼロ知識証明・セキュリティ）にて取り組んでいる。現在執筆中のため、詳細は完成後に掲載予定です。<br>
     <a href="https://github.com/ntowa1114/grad_res" target="_blank" rel="noopener">GitHub</a></dd>
+
+    <dt>Amazon商品比較アプリ</dt>
+    <dd>OpenAI APIを用いてAmazonの2商品の比較をおこなうWebアプリ<br>
+    <a href="https://github.com/ntowa1114/amazon_compare" target="_blank" rel="noopener">GitHub</a></dd>
+
+    <dt>バンドマン楽曲管理アプリ</dt>
+    <dd>楽曲の管理やライブのスケジュール、楽曲の登録ができるiOSアプリ<br>
+    <a href="https://github.com/ntowa1114/Band-man-Task" target="_blank" rel="noopener">GitHub</a></dd>
+
+    <dt>シフト希望提出文生成アプリ</dt>
+    <dd>バイト先のスケジュールの定型文を日毎に選択して生成できるWebアプリ<br>
+    <a href="https://github.com/ntowa1114/shiftokuru" target="_blank" rel="noopener">GitHub</a></dd>
   </dl>
 </section>
-
+<section id="history">
+  <h2>History</h2>
+  <p></p>
+</section>
 <section id="contact">
   <h2>Contact</h2>
   <p>Email：<a href="mailto:ntowa041114@gmail.com">ntowa041114@gmail.com</a></p>
+  <p>Email:<a href="mailto:tato4dev@gmail.com">tato4dev@gmail.com</a></p>
+  
 </section>
